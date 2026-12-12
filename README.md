@@ -42,7 +42,7 @@ cloud-ir-runbook/
 ### 1. Run Local IR Simulation
 
 ```powershell
-cd C:\Users\khadk\.gemini\antigravity\scratch\cloud-ir-runbook
+cd cloud-ir-runbook
 $env:PYTHONPATH = "."
 .\.venv\Scripts\python.exe scripts\simulate_ir_workflow.py
 ```
